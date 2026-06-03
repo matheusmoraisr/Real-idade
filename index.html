@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indicadores de desigualdade no Brasil</title>
+  <link rel="stylesheet" href="main.css" />
+  <script src="apps.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Indicadores de desigualdade no Brasil</h1>
+
+    <label for="selection">Selecione um indicador:</label>
+    <select id="selection">
+      <option value="nenhum">Nenhum</option>
+      <option value="renda-mensal">Renda domiciliar per capita</option>
+      <option value="analfabetismo">Taxa de analfabetismo</option>
+      <option value="pobreza">Populacao abaixo da linha de pobreza</option>
+      <option value="gini">Indice de Gini</option>
+      <option value="esgoto-inadequado">Domicilios com esgotamento inadequado</option>
+      <option value="coleta-lixo">Domicilios com coleta de lixo</option>
+      <option value="escolaridade">Escolaridade media</option>
+    </select>
+
+    <section id="formulario" class="formulario" hidden>
+      <label id="input-label" for="valor-usuario">Digite o valor da sua realidade:</label>
+      <input type="number" id="valor-usuario" step="0.01" min="0" />
+      <button id="submit" class="botao-desigual">Calcular</button>
+    </section>
+
+    <p id="descricao" class="descricao"></p>
+    <p id="resultado" class="resultado"></p>
+  </main>
+</body>
+</html>

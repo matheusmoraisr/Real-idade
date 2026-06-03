@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #172026;
+  background: #eef2f3;
+}
+
+.container {
+  width: min(680px, calc(100% - 32px));
+  margin: 48px auto;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #d7dee2;
+  border-radius: 8px;
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+select,
+input {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid #aeb9bf;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.formulario {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.botao-desigual {
+  width: fit-content;
+  color: #ffffff;
+  background: #1f6f78;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.botao-desigual:hover {
+  background: #185962;
+}
+
+.descricao,
+.resultado {
+  margin: 18px 0 0;
+  line-height: 1.5;
+}
+
+.resultado {
+  font-weight: 700;
+}
