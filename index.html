@@ -3,24 +3,38 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Indicadores de desigualdade no Brasil</title>
+  <title>Realidades</title>
   <link rel="stylesheet" href="main.css" />
   <script src="apps.js" defer></script>
 </head>
 <body>
   <main class="container">
-    <h1>Indicadores de desigualdade no Brasil</h1>
+    <h1>Realidades</h1>
+    <h2>Compare sua realidade com os indicadores de desigualdade no Brasil</h2>
+
+    <p>Por quantas vezes já não reclamamos de nossas vidas sem olhar para o outro lado da janela e observar o outro em situação de vulneranilidade?<br><br>
+    Muitas vezes passamos por algumas dificuldades — as vezes muitas — e nos sentimos os mais injustiçados do mundo. Mas, alguns passam por verdadeiras <strong>impossibilidades.</strong><br><br>
+    </p>
 
     <label for="selection">Selecione um indicador:</label>
     <select id="selection">
       <option value="nenhum">Nenhum</option>
-      <option value="renda-mensal">Renda domiciliar per capita</option>
+      <option value="renda-mensal">Renda por pessoa na sua casa</option>
       <option value="analfabetismo">Taxa de analfabetismo</option>
-      <option value="pobreza">Populacao abaixo da linha de pobreza</option>
-      <option value="gini">Indice de Gini</option>
-      <option value="esgoto-inadequado">Domicilios com esgotamento inadequado</option>
-      <option value="coleta-lixo">Domicilios com coleta de lixo</option>
-      <option value="escolaridade">Escolaridade media</option>
+      <option value="pobreza">População abaixo da linha de pobreza</option>
+      <option value="gini">Desigualdade na sua região (Índice de Gini)</option>
+      <option value="esgoto-inadequado">Domicílios com esgotamento inadequado</option>
+      <option value="coleta-lixo">Domicílios com coleta de lixo</option>
+      <option value="escolaridade">Escolaridade média</option>
+      <option value="desemprego">Taxa de desemprego</option>
+      <option value="horas-trabalhadas">Horas trabalhadas por semana</option>
+      <option value="tempo-de-transporte">Tempo de transporte</option>
+      <option value="acesso-à-água">Acesso à água</option>
+      <option value="acesso-à-saúde">Acesso à saúde</option>
+      <option value="acesso-à-educação">Acesso à educação</option>
+      <option value="acesso-à-internet">Acesso à internet</option>
+      <option value="acesso-à-transporte">Acesso ao transporte</option>
+      <option value="acesso-à-energia">Acesso à energia elétrica</option>
     </select>
 
     <section id="formulario" class="formulario" hidden>
@@ -31,6 +45,15 @@
 
     <p id="descricao" class="descricao"></p>
     <p id="resultado" class="resultado"></p>
+
+    <h1>O 1%</h1>
+    <p>No Brasil, aproximadamente 1% das maiores propriedades rurais concentra quase 50% de toda a área agricultável do país. Em contrapartida, os 50% menores estabelecimentos (propriedades de até 10 hectares) ocupam apenas 2,3% do território rural. Esta disparidade é uma das maiores do mundo e reflete uma profunda desigualdade na distribuição de terras. <a href="https://www.bbc.com/portuguese/noticias/2021/09/211025_brasil_desigualdade_terra" target="_blank">Saiba mais</a> <br><br>
+    Entre os anos de 2017 e 2023, a parcela 0,1% mais rica do país viu a renda crescer em uma velocidade cinco vezes maior que o conjunto dos brasileiros. Em seis anos, a renda real no topo da pirâmide, composto por 160 mil pessoas, cresceu 6,9%, superando o ritmo de 1,4% da média dos brasileiros.
+
+Com essa diferença, o 0,1% mais rico deixou de deter 9,1% da renda do Brasil, em 2017, para concentrar 12,5%, em 2023. <strong>Assim, os ricos concentram mais renda e conhecimento, o que consequentemente aumenta mais a desigualdade e o abismo de oportunidades entre os estratos da população brasileira e mundial.</strong>
+    </p>
+    <p>Fontes: https://agenciabrasil.ebc.com.br/economia/noticia/2025-08/renda-do-01-mais-rico-cresce-cinco-vezes-mais-que-media-geral
+    </p>
   </main>
 </body>
 </html>
